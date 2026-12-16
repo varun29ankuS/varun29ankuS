@@ -2,9 +2,9 @@
 
 **I build AI whose work you can check.** I'm a mechanical engineer with 13 years of hands-on CAD and physical-systems work. Now I build AI that measures its own results.
 
-<a href="https://github.com/varun29ankuS/Roshera-CAD/blob/main/assets/roshera-flange-demo.mp4"><img src="assets/roshera-flange-demo.gif" width="640" alt="Roshera's agent builds a flange described in words, refuses a fillet that would cut its countersinks, and draws the part; the kernel certifies the solid" /></a>
+<a href="https://github.com/varun29ankuS/Roshera-CAD"><img src="assets/roshera-flange-demo.gif" width="800" alt="Roshera's agent builds a flange described in words, refuses a fillet that would cut its countersinks, and draws the part; the kernel certifies the solid" /></a>
 
-<sub>Describe a part, get a verified model and its drawing. A fillet that would cut the countersinks is refused, not faked. <a href="https://github.com/varun29ankuS/Roshera-CAD/blob/main/assets/roshera-flange-demo.mp4">Watch the 2-minute video</a>.</sub>
+<sub>Describe a part, get a verified model and its drawing. A fillet that would cut the countersinks is refused, not faked. Waits are sped up as marked.</sub>
 
 | | What it is |
 |---|---|
